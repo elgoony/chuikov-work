@@ -45,8 +45,8 @@ text: {
   bio2:'My musical background drives the rhythm of every cut — I write the music and design the sound in the same pass as the edit.',
   brandsL:'Brands & artists',watch:'Watch on Vimeo',close:'Close',next:'Next',prev:'Previous',
   com:'Commercial',mv:'Music video',
-  a1t:'Gold',a1s:'Collision Awards 2025',a1d:'Campaign — Media & Entertainment · WoT Blitz × deadmau5 “Hits Different”',
-  a2t:'3× Silver',a2s:'Collision Awards 2025',a2d:'3D/CG Animation · Use of Music · Promotional Video — “Familiars”',
+  a1t:'Gold',a1s:'Collision Awards 2025',a1d:'WoT Blitz × deadmau5 “Hits Different” — Campaign, Media & Entertainment',
+  a2t:'3× Silver',a2s:'Collision Awards 2025',a2d:'WoT Blitz × deadmau5 “Familiars” — 3D/CG Animation, Use of Music, Promotional Video',
   a3t:'Official Selection',a3s:'Berlin Commercial 2025',a3d:'PUMA “Speedcat” — VFX/Animation',
   a4t:'Shortlist',a4s:'Berlin Commercial 2024',a4d:'PUMA “Velophasis” — VFX/Animation'},
  de:{role:'Film Editor & Komponist',work:'Arbeiten',about:'Über mich',awards:'Auszeichnungen',contact:'Kontakt',music:'Composer Reel ↗',
@@ -54,8 +54,8 @@ text: {
   bio2:'Mein musikalischer Hintergrund bestimmt den Rhythmus jedes Schnitts – Musik und Sounddesign entstehen bei mir im selben Arbeitsgang wie der Schnitt.',
   brandsL:'Marken & Artists',watch:'Auf Vimeo ansehen',close:'Schließen',next:'Weiter',prev:'Zurück',
   com:'Werbespot',mv:'Musikvideo',
-  a1t:'Gold',a1s:'Collision Awards 2025',a1d:'Kampagne — Media & Entertainment · WoT Blitz × deadmau5 „Hits Different“',
-  a2t:'3× Silber',a2s:'Collision Awards 2025',a2d:'3D/CG Animation · Use of Music · Promotional Video — „Familiars“',
+  a1t:'Gold',a1s:'Collision Awards 2025',a1d:'WoT Blitz × deadmau5 „Hits Different“ — Kampagne, Media & Entertainment',
+  a2t:'3× Silber',a2s:'Collision Awards 2025',a2d:'WoT Blitz × deadmau5 „Familiars“ — 3D/CG Animation, Use of Music, Promotional Video',
   a3t:'Official Selection',a3s:'Berlin Commercial 2025',a3d:'PUMA „Speedcat“ — VFX/Animation',
   a4t:'Shortlist',a4s:'Berlin Commercial 2024',a4d:'PUMA „Velophasis“ — VFX/Animation'}
 }
