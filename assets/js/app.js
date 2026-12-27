@@ -14,6 +14,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Ссылки переключателя языка: EN = корень, DE = /de/. Выбор запоминаем.
 const langHref = l => (l === 'en' ? BASE : BASE + 'de/');
 function langSwitch(){
+  if (!S.showDE) return '';
   return `<div class="lang" role="group" aria-label="Language">
     <a href="${langHref('en')}" data-lang="en" hreflang="en" class="${L==='en'?'on':''}" aria-label="English"${L==='en'?' aria-current="true"':''}>EN</a>
     <a href="${langHref('de')}" data-lang="de" hreflang="de" class="${L==='de'?'on':''}" aria-label="Deutsch"${L==='de'?' aria-current="true"':''}>DE</a>
@@ -37,7 +38,7 @@ $('#app').innerHTML = `
     <a href="#work">${t.work}</a><a href="#about">${t.about}</a><a href="#awards">${t.awards}</a><a href="#contact">${t.contact}</a>
   </nav>
   <a class="logo" href="#top" aria-label="chuikov — ${esc(t.role)}">${logo}</a>
-  <div class="right"><a class="hide-s" href="${S.contacts.music}" target="_blank" rel="noopener">onewoten ↗</a>${langSwitch()}</div>
+  <div class="right">${langSwitch()}</div>
 </header>
 
 <main id="work" class="grid">

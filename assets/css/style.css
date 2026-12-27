@@ -116,10 +116,9 @@ section,main{scroll-margin-top:100px}
 
 /* --- адаптив --- */
 @media (max-width:1180px){.grid{grid-auto-rows:110px}.cap b{font-size:28px}.nav,.right{font-size:14px}.hdr{padding:12px 18px}}
-@media (max-width:900px){.hide-s{display:none!important}}
 @media (max-width:760px){
   .hdr{padding:10px 16px;grid-template-columns:auto 1fr}
-  .nav,.hide-s{display:none!important}
+  .nav{display:none!important}
   .logo b{font-size:28px}.logo i{font-size:24px}
   .grid{grid-template-columns:1fr;grid-auto-rows:auto}
   .grid>.tile{grid-column:auto!important;grid-row:auto!important;aspect-ratio:4/5;height:auto}

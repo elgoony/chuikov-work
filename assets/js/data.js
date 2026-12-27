@@ -3,6 +3,10 @@
 // Размер плитки на сетке 12 колонок: size:[колонки, ряды] (ряд = 150px).
 window.SITE = {
 
+// Немецкая версия скрыта. Чтобы вернуть: здесь true + раскомментировать
+// блок DE в index.html + убрать блок «DE скрыта» в de/index.html.
+showDE: false,
+
 works: [
  {id:'deadmau5',brand:'WoT Blitz × deadmau5',title:{en:'“Familiars” — music video',de:'„Familiars“ — Musikvideo'},kind:'mv',role:{en:'Edit',de:'Schnitt'},credit:{en:'Director Anton Shavkero · VFX AVE, CLAN, PLAYSENSE',de:'Regie Anton Shavkero · VFX AVE, CLAN, PLAYSENSE'},award:{en:'Gold + 3× Silver · Collision Awards 2025',de:'Gold + 3× Silber · Collision Awards 2025'},stat:{en:'1.3M views on YouTube',de:'1,3 Mio. Aufrufe auf YouTube'},v:1035532917,size:[6,4]},
  {id:'mercem',brand:'Nike',title:{en:'Mercurial Superfly — “Merc ’Em”',de:'Mercurial Superfly — „Merc ’Em“'},kind:'com',role:{en:'Edit · Sound',de:'Schnitt · Sound'},credit:{en:'Director Anton Shavkero · Art direction CLAN',de:'Regie Anton Shavkero · Art Direction CLAN'},v:1204149426,vert:1,size:[3,4]},
