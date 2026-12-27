@@ -40,7 +40,7 @@ awards: [
 ],
 
 text: {
- en:{role:'film editor & composer',work:'Work',about:'About',awards:'Awards',contact:'Contact',music:'I write music ↗',
+ en:{role:'film editor & composer',work:'Work',about:'About',awards:'Awards',contact:'Contact',music:'My music ↗',
   bio1:'Film editor and composer based in Berlin. I cut commercials, music videos and films with heavy CGI for production companies and CGI studios.',
   bio2:'My musical background drives the rhythm of every cut — I write the music and design the sound in the same pass as the edit.',
   brandsL:'Brands & artists',watch:'Watch on Vimeo',close:'Close',next:'Next',prev:'Previous',
@@ -49,7 +49,7 @@ text: {
   a2t:'3× Silver',a2s:'Collision Awards 2025',a2d:'3D/CG Animation · Use of Music · Promotional Video — “Familiars”',
   a3t:'Official Selection',a3s:'Berlin Commercial 2025',a3d:'PUMA “Speedcat” — VFX/Animation',
   a4t:'Shortlist',a4s:'Berlin Commercial 2024',a4d:'PUMA “Velophasis” — VFX/Animation'},
- de:{role:'Film Editor & Komponist',work:'Arbeiten',about:'Über mich',awards:'Auszeichnungen',contact:'Kontakt',music:'Ich schreibe Musik ↗',
+ de:{role:'Film Editor & Komponist',work:'Arbeiten',about:'Über mich',awards:'Auszeichnungen',contact:'Kontakt',music:'Meine Musik ↗',
   bio1:'Film Editor und Komponist in Berlin. Ich schneide Werbespots, Musikvideos und Filme mit viel CGI für Produktionsfirmen und CGI-Studios.',
   bio2:'Mein musikalischer Hintergrund bestimmt den Rhythmus jedes Schnitts – Musik und Sounddesign entstehen bei mir im selben Arbeitsgang wie der Schnitt.',
   brandsL:'Marken & Artists',watch:'Auf Vimeo ansehen',close:'Schließen',next:'Weiter',prev:'Zurück',
