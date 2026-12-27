@@ -35,7 +35,7 @@ const tag = (txt, cls='') => `<span class="tag ${cls}">${esc(txt)}</span>`;
 $('#app').innerHTML = `
 <header class="hdr">
   <nav class="nav" aria-label="Main">
-    <a href="#work">${t.work}</a><a href="#about">${t.about}</a><a href="#awards">${t.awards}</a><a href="#contact">${t.contact}</a>
+    <a href="#work">${t.work}</a><a href="#about">${t.about}</a><a href="mailto:${S.contacts.email}">${t.contact}</a>
   </nav>
   <a class="logo" href="#top" aria-label="chuikov — ${esc(t.role)}">${logo}</a>
   <div class="right">${langSwitch()}</div>
